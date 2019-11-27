@@ -1,0 +1,1 @@
+![](https://trello-attachments.s3.amazonaws.com/5dc99969af068f8a48d89589/5dcc495aa0eae6273c36fc1b/65d9eb2c846da9625538f5a4e1748d4d/Alternarive_Database_Diagram.png)
